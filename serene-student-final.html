@@ -1,0 +1,1612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serene Student ✨ Your Wellness Haven</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Quicksand:wght@300;400;500;600;700&family=Pacifico&family=DM+Serif+Display&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --lavender: #E8D5F2;
+            --peach: #FFD5CD;
+            --mint: #C8E6C9;
+            --pink: #FFE4E8;
+            --cream: #FFF9F0;
+            --sky: #D4E5F7;
+            --coral: #FF9999;
+            --purple: #B39DDB;
+            --text-dark: #5A4A6A;
+            --text-med: #8B7B9B;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(180deg, 
+                #D4E5F7 0%, 
+                #E8D5F2 30%, 
+                #FFE4E8 60%, 
+                #FFD5CD 100%);
+            background-attachment: fixed;
+            color: var(--text-dark);
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Dreamy animated background */
+        .dreamy-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+            opacity: 0.15;
+        }
+
+        .bg-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            animation: orbFloat 20s infinite ease-in-out;
+        }
+
+        .orb1 {
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, var(--lavender), transparent);
+            top: 10%;
+            left: -10%;
+            animation-delay: 0s;
+        }
+
+        .orb2 {
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, var(--peach), transparent);
+            top: 40%;
+            right: -15%;
+            animation-delay: 5s;
+        }
+
+        .orb3 {
+            width: 350px;
+            height: 350px;
+            background: radial-gradient(circle, var(--mint), transparent);
+            bottom: 10%;
+            left: 30%;
+            animation-delay: 10s;
+        }
+
+        @keyframes orbFloat {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            33% { transform: translate(50px, -50px) scale(1.1); }
+            66% { transform: translate(-30px, 30px) scale(0.9); }
+        }
+
+        /* Floating petals */
+        .petal {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            background: white;
+            border-radius: 50%;
+            pointer-events: none;
+            opacity: 0.6;
+            animation: petalFall linear infinite;
+        }
+
+        @keyframes petalFall {
+            0% {
+                transform: translateY(-100px) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.6;
+            }
+            90% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Sparkles */
+        .sparkle {
+            position: fixed;
+            width: 4px;
+            height: 4px;
+            background: white;
+            border-radius: 50%;
+            pointer-events: none;
+            box-shadow: 0 0 10px white;
+            animation: twinkle 2s infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0; transform: scale(0); }
+            50% { opacity: 1; transform: scale(1); }
+        }
+
+        /* Header */
+        header {
+            position: relative;
+            text-align: center;
+            padding: 120px 20px 90px;
+            z-index: 1;
+        }
+
+        .site-title {
+            font-family: 'Pacifico', cursive;
+            font-size: 4.5rem;
+            background: linear-gradient(135deg, #B39DDB 0%, #FF9999 50%, #B39DDB 100%);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradientShift 5s ease infinite;
+            filter: drop-shadow(4px 4px 0px rgba(255, 255, 255, 0.6));
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .tagline {
+            font-family: 'Caveat', cursive;
+            font-size: 2.2rem;
+            color: var(--text-dark);
+            margin-bottom: 50px;
+            opacity: 0;
+            animation: fadeInUp 1s ease 0.3s forwards;
+            font-weight: 600;
+        }
+
+        /* Dreamy affirmation with image background */
+        .affirmation-box {
+            max-width: 750px;
+            margin: 0 auto;
+            padding: 50px 45px;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(30px);
+            border-radius: 50px;
+            box-shadow: 
+                0 25px 70px rgba(0, 0, 0, 0.15),
+                inset 0 2px 0 rgba(255, 255, 255, 1),
+                0 0 0 1px rgba(255, 255, 255, 0.8);
+            border: 3px solid rgba(255, 255, 255, 0.6);
+            position: relative;
+            animation: float 8s ease-in-out infinite;
+            overflow: hidden;
+        }
+
+        .affirmation-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, 
+                rgba(232, 213, 242, 0.3), 
+                rgba(255, 213, 205, 0.3));
+            z-index: 0;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .sparkle-icon {
+            position: absolute;
+            font-size: 3rem;
+            animation: pulse 2.5s ease-in-out infinite;
+            filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.8));
+        }
+
+        .sparkle-icon.left {
+            top: -25px;
+            left: 35px;
+        }
+
+        .sparkle-icon.right {
+            bottom: -25px;
+            right: 35px;
+            animation-delay: 1.2s;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1) rotate(0deg); opacity: 1; }
+            50% { transform: scale(1.4) rotate(15deg); opacity: 0.8; }
+        }
+
+        .affirmation-box p {
+            font-size: 1.5rem;
+            font-style: italic;
+            color: var(--text-dark);
+            font-weight: 600;
+            line-height: 2.2;
+            position: relative;
+            z-index: 1;
+            text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 50px 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Creator Section with dreamy image */
+        .creator-section {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(30px);
+            border-radius: 60px;
+            padding: 80px 70px;
+            margin: 100px auto;
+            box-shadow: 
+                0 35px 90px rgba(0, 0, 0, 0.15),
+                inset 0 2px 0 rgba(255, 255, 255, 1),
+                0 0 0 1px rgba(255, 255, 255, 0.9);
+            border: 4px solid rgba(255, 255, 255, 0.7);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Beautiful background image for creator section */
+        .creator-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: url('/mnt/user-data/uploads/1000052438.jpg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.08;
+            z-index: 0;
+            border-radius: 60px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            text-align: center;
+            background: linear-gradient(135deg, var(--purple), var(--coral));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 25px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .title-divider {
+            width: 140px;
+            height: 6px;
+            background: linear-gradient(to right, var(--coral), var(--purple), var(--coral));
+            margin: 25px auto 60px;
+            border-radius: 10px;
+            position: relative;
+            box-shadow: 0 4px 15px rgba(179, 157, 219, 0.4);
+        }
+
+        .title-divider::before,
+        .title-divider::after {
+            content: '✦';
+            position: absolute;
+            top: -10px;
+            color: var(--purple);
+            font-size: 1.5rem;
+            filter: drop-shadow(0 2px 5px rgba(179, 157, 219, 0.6));
+        }
+
+        .title-divider::before { left: -30px; }
+        .title-divider::after { right: -30px; }
+
+        .creator-content {
+            display: grid;
+            grid-template-columns: 340px 1fr;
+            gap: 70px;
+            align-items: start;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Enhanced profile card */
+        .profile-card {
+            background: linear-gradient(135deg, 
+                rgba(232, 213, 242, 0.9), 
+                rgba(255, 213, 205, 0.9));
+            backdrop-filter: blur(20px);
+            padding: 45px;
+            border-radius: 45px;
+            text-align: center;
+            box-shadow: 
+                0 25px 60px rgba(0, 0, 0, 0.2),
+                inset 0 2px 5px rgba(255, 255, 255, 0.8),
+                0 0 0 1px rgba(255, 255, 255, 0.6);
+            position: sticky;
+            top: 30px;
+            border: 4px solid rgba(255, 255, 255, 0.6);
+        }
+
+        .profile-img-wrapper {
+            width: 240px;
+            height: 240px;
+            margin: 0 auto 30px;
+            background: white;
+            border-radius: 50%;
+            padding: 10px;
+            box-shadow: 
+                0 20px 50px rgba(0, 0, 0, 0.25),
+                inset 0 3px 8px rgba(255, 255, 255, 1);
+            position: relative;
+            overflow: hidden;
+            border: 5px solid rgba(255, 255, 255, 0.8);
+        }
+
+        /* Shimmer effect */
+        .profile-img-wrapper::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, 
+                transparent, 
+                rgba(255, 255, 255, 0.4), 
+                transparent);
+            animation: shimmer 3s infinite;
+            z-index: 2;
+        }
+
+        @keyframes shimmer {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+        }
+
+        .profile-img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            position: relative;
+            z-index: 1;
+        }
+
+        .profile-placeholder {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #D4E5F7, #C8E6C9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            color: white;
+            text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .profile-name {
+            font-family: 'Pacifico', cursive;
+            font-size: 2.6rem;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+            text-shadow: 3px 3px 0 rgba(255, 255, 255, 0.6);
+            letter-spacing: 1px;
+        }
+
+        .profile-title {
+            font-size: 1.2rem;
+            color: var(--text-med);
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .story-text {
+            font-size: 1.18rem;
+            line-height: 2.3;
+            color: var(--text-dark);
+        }
+
+        .story-text h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            color: var(--purple);
+            margin: 45px 0 25px;
+            position: relative;
+            padding-left: 35px;
+            font-weight: 700;
+        }
+
+        .story-text h3::before {
+            content: '🌸';
+            position: absolute;
+            left: 0;
+            filter: drop-shadow(0 2px 5px rgba(179, 157, 219, 0.4));
+        }
+
+        .story-text p {
+            margin-bottom: 28px;
+        }
+
+        .story-text strong {
+            color: var(--coral);
+            font-weight: 700;
+        }
+
+        /* Interactive Topic Cards with Image Backgrounds */
+        .topics-section {
+            margin: 120px auto;
+        }
+
+        .topics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 40px;
+            margin-top: 70px;
+        }
+
+        .topic-card {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(30px);
+            border-radius: 40px;
+            padding: 0;
+            text-align: center;
+            box-shadow: 
+                0 20px 50px rgba(0, 0, 0, 0.12),
+                inset 0 2px 0 rgba(255, 255, 255, 1),
+                0 0 0 1px rgba(255, 255, 255, 0.9);
+            border: 3px solid rgba(255, 255, 255, 0.7);
+            cursor: pointer;
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            height: 400px;
+        }
+
+        /* Beautiful image backgrounds for each card */
+        .topic-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-size: cover;
+            background-position: center;
+            opacity: 0.25;
+            transition: all 0.6s;
+            z-index: 0;
+        }
+
+        .topic-card:nth-child(1)::before { 
+            background-image: url('/mnt/user-data/uploads/1000052434.jpg');
+        }
+        .topic-card:nth-child(2)::before { 
+            background-image: url('/mnt/user-data/uploads/1000052439.jpg');
+        }
+        .topic-card:nth-child(3)::before { 
+            background-image: url('/mnt/user-data/uploads/1000052429.jpg');
+        }
+        .topic-card:nth-child(4)::before { 
+            background-image: url('/mnt/user-data/uploads/1000052440.jpg');
+        }
+        .topic-card:nth-child(5)::before { 
+            background-image: url('/mnt/user-data/uploads/1000052430.jpg');
+        }
+        .topic-card:nth-child(6)::before { 
+            background-image: url('/mnt/user-data/uploads/1000052431.jpg');
+        }
+
+        /* Gradient overlay */
+        .topic-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, 
+                rgba(255, 255, 255, 0.95) 0%, 
+                rgba(255, 255, 255, 0.8) 100%);
+            opacity: 1;
+            transition: opacity 0.6s;
+            z-index: 1;
+        }
+
+        .topic-card:hover::before {
+            opacity: 0.6;
+            transform: scale(1.1);
+        }
+
+        .topic-card:hover::after {
+            opacity: 0.3;
+        }
+
+        .topic-card:hover {
+            transform: translateY(-18px) scale(1.04);
+            box-shadow: 
+                0 35px 80px rgba(0, 0, 0, 0.25),
+                inset 0 2px 0 rgba(255, 255, 255, 1),
+                0 0 0 1px rgba(255, 255, 255, 0.9);
+        }
+
+        .topic-content {
+            position: relative;
+            z-index: 2;
+            padding: 50px 35px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .topic-icon {
+            font-size: 4.5rem;
+            margin-bottom: 25px;
+            display: inline-block;
+            transition: all 0.6s;
+            filter: drop-shadow(0 8px 15px rgba(0, 0, 0, 0.15));
+        }
+
+        .topic-card:hover .topic-icon {
+            transform: scale(1.4) rotate(15deg);
+            filter: drop-shadow(0 12px 25px rgba(0, 0, 0, 0.3));
+        }
+
+        .topic-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.1rem;
+            color: var(--text-dark);
+            margin-bottom: 18px;
+            transition: all 0.6s;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.8);
+        }
+
+        .topic-card:hover h3 {
+            color: var(--text-dark);
+            transform: scale(1.08);
+            text-shadow: 3px 3px 8px rgba(255, 255, 255, 0.9);
+        }
+
+        .topic-card p {
+            color: var(--text-med);
+            font-size: 1.1rem;
+            line-height: 2;
+            transition: all 0.6s;
+            font-weight: 500;
+        }
+
+        .topic-card:hover p {
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(15px);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 50px;
+            padding: 70px;
+            max-width: 850px;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            box-shadow: 0 40px 120px rgba(0, 0, 0, 0.4);
+            animation: modalSlideIn 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 3px solid rgba(255, 255, 255, 0.5);
+        }
+
+        @keyframes modalSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(60px) scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 25px;
+            right: 35px;
+            font-size: 3.5rem;
+            cursor: pointer;
+            color: var(--text-med);
+            transition: all 0.4s;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: rgba(0, 0, 0, 0.05);
+            line-height: 1;
+        }
+
+        .close-modal:hover {
+            transform: rotate(180deg) scale(1.1);
+            background: var(--coral);
+            color: white;
+            box-shadow: 0 8px 20px rgba(255, 153, 153, 0.4);
+        }
+
+        .modal-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--purple);
+            margin-bottom: 35px;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .modal-content .content-body {
+            font-size: 1.15rem;
+            line-height: 2.1;
+            color: var(--text-dark);
+        }
+
+        .modal-content .content-body h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--coral);
+            margin: 35px 0 18px;
+            font-weight: 700;
+        }
+
+        .modal-content .content-body ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .modal-content .content-body li {
+            padding: 14px 0;
+            padding-left: 35px;
+            position: relative;
+            line-height: 1.9;
+        }
+
+        .modal-content .content-body li::before {
+            content: '🌸';
+            position: absolute;
+            left: 0;
+            font-size: 1.2rem;
+        }
+
+        .modal-content .content-body ol {
+            padding-left: 30px;
+        }
+
+        .modal-content .content-body ol li {
+            padding-left: 10px;
+        }
+
+        /* Why Section with dreamy background */
+        .why-section {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(30px);
+            border-radius: 60px;
+            padding: 80px 70px;
+            margin: 120px auto;
+            box-shadow: 
+                0 35px 90px rgba(0, 0, 0, 0.15),
+                inset 0 2px 0 rgba(255, 255, 255, 1),
+                0 0 0 1px rgba(255, 255, 255, 0.9);
+            border: 4px solid rgba(255, 255, 255, 0.7);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .why-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('/mnt/user-data/uploads/1000052432.jpg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.06;
+            z-index: 0;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .why-item {
+            background: linear-gradient(135deg, 
+                rgba(255, 255, 255, 0.95), 
+                rgba(255, 249, 240, 0.95));
+            backdrop-filter: blur(20px);
+            padding: 45px 35px;
+            border-radius: 35px;
+            text-align: center;
+            box-shadow: 
+                0 12px 35px rgba(0, 0, 0, 0.1),
+                inset 0 1px 0 rgba(255, 255, 255, 1);
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            transition: all 0.5s;
+        }
+
+        .why-item:hover {
+            transform: translateY(-12px) scale(1.03);
+            box-shadow: 
+                0 25px 60px rgba(0, 0, 0, 0.2),
+                inset 0 1px 0 rgba(255, 255, 255, 1);
+        }
+
+        .why-icon {
+            font-size: 4rem;
+            margin-bottom: 22px;
+            display: inline-block;
+            filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.15));
+            transition: transform 0.5s;
+        }
+
+        .why-item:hover .why-icon {
+            transform: scale(1.2) rotate(10deg);
+        }
+
+        .why-item h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.85rem;
+            color: var(--purple);
+            margin-bottom: 18px;
+            font-weight: 700;
+        }
+
+        .why-item p {
+            color: var(--text-med);
+            line-height: 2;
+            font-size: 1.08rem;
+        }
+
+        /* Resources */
+        .resources-section {
+            margin: 120px auto;
+        }
+
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 35px;
+            margin-top: 70px;
+        }
+
+        .resource-card {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(30px);
+            border-radius: 35px;
+            padding: 45px 40px;
+            box-shadow: 
+                0 18px 45px rgba(0, 0, 0, 0.12),
+                inset 0 2px 0 rgba(255, 255, 255, 1),
+                0 0 0 1px rgba(255, 255, 255, 0.9);
+            border: 3px solid rgba(255, 255, 255, 0.7);
+            transition: all 0.5s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .resource-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('/mnt/user-data/uploads/1000052433.jpg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.05;
+            transition: opacity 0.5s;
+        }
+
+        .resource-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 28px 65px rgba(0, 0, 0, 0.18);
+        }
+
+        .resource-card:hover::before {
+            opacity: 0.1;
+        }
+
+        .resource-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.9rem;
+            color: var(--coral);
+            margin-bottom: 25px;
+            text-align: center;
+            font-weight: 700;
+            position: relative;
+            z-index: 1;
+        }
+
+        .resource-card ul {
+            list-style: none;
+            position: relative;
+            z-index: 1;
+        }
+
+        .resource-card li {
+            padding: 14px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+            color: var(--text-dark);
+            font-size: 1.08rem;
+            font-weight: 500;
+        }
+
+        .resource-card li:last-child {
+            border-bottom: none;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 100px 20px 60px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-text {
+            font-family: 'Caveat', cursive;
+            font-size: 2rem;
+            color: var(--text-dark);
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+
+        .footer-heart {
+            color: var(--coral);
+            font-size: 2.5rem;
+            display: inline-block;
+            animation: heartbeat 1.5s infinite;
+            filter: drop-shadow(0 4px 8px rgba(255, 153, 153, 0.5));
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            25% { transform: scale(1.35); }
+            50% { transform: scale(1.15); }
+            75% { transform: scale(1.35); }
+        }
+
+        .social-links {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            margin-top: 35px;
+        }
+
+        .social-links a {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            text-decoration: none;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+            transition: all 0.5s;
+            border: 3px solid rgba(255, 255, 255, 0.6);
+        }
+
+        .social-links a:hover {
+            transform: translateY(-10px) scale(1.15);
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+            background: var(--purple);
+            border-color: var(--purple);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .site-title {
+                font-size: 3.2rem;
+            }
+
+            .tagline {
+                font-size: 1.6rem;
+            }
+
+            .creator-content {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+
+            .profile-card {
+                position: relative;
+                top: 0;
+            }
+
+            .modal-content {
+                padding: 50px 35px;
+            }
+
+            .creator-section,
+            .why-section {
+                padding: 60px 35px;
+            }
+
+            .topic-card {
+                height: 380px;
+            }
+
+            .section-title {
+                font-size: 2.8rem;
+            }
+        }
+
+        /* Scroll reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 1s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, var(--purple), var(--coral));
+            border-radius: 10px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, var(--coral), var(--purple));
+        }
+    </style>
+</head>
+<body>
+    <!-- Dreamy animated background -->
+    <div class="dreamy-bg">
+        <div class="bg-orb orb1"></div>
+        <div class="bg-orb orb2"></div>
+        <div class="bg-orb orb3"></div>
+    </div>
+
+    <!-- Falling petals container -->
+    <div id="petals-container"></div>
+
+    <!-- Sparkles container -->
+    <div id="sparkles-container"></div>
+
+    <!-- Header -->
+    <header>
+        <h1 class="site-title">Serene Student</h1>
+        <p class="tagline">Your magical corner for wellness & self-care ☁️✨</p>
+        <div class="affirmation-box">
+            <div class="sparkle-icon left">✨</div>
+            <div class="sparkle-icon right">✨</div>
+            <p id="affirmation">"You are worthy of peace, rest, and all the good things coming your way"</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Meet the Creator -->
+        <section class="creator-section reveal">
+            <h2 class="section-title">Meet the Creator</h2>
+            <div class="title-divider"></div>
+            
+            <div class="creator-content">
+                <div class="profile-card">
+                    <div class="profile-img-wrapper">
+                        <!-- Replace this div with: <img src="path-to-riya-photo.jpg" class="profile-img" alt="Riya"> -->
+                         <img src="riya.jpg" class="profile-img" alt="Riya">
+
+                    </div>
+                    <h3 class="profile-name">Riya</h3>
+                    <p class="profile-title">H.M STUDENT</p>
+                </div>
+
+                <div class="story-text">
+                    <p>Hey there, beautiful soul! 💜</p>
+                    
+                    <p>I'm Riya, an H.M student just like you, navigating the wonderful chaos of college life in Jalandhar. I created this cozy space because I've witnessed too many friends (including myself!) drowning under the weight of assignments, exams, and the constant pressure to be "perfect."</p>
+
+                    <h3>Why This Journey Began ✨</h3>
+                    
+                    <p>During my second year, I watched my closest friend completely break down during finals week. She wasn't sleeping, barely eating, and convinced herself that one bad grade would destroy her future. That moment shook me to my core.</p>
+
+                    <p>I realized we're all silently battling <strong>stress, anxiety, and burnout</strong>—but nobody talks about it. We're expected to have it all figured out, when really, we're just trying to survive.</p>
+
+                    <h3>My Transformation 🌱</h3>
+
+                    <p>I started small—5 minutes of meditation before bed, simple stretches between study sessions, actually eating breakfast. Nothing dramatic. But slowly, everything changed. I found my peace again. I learned that <strong>taking care of your mental health isn't selfish—it's survival</strong>.</p>
+
+                    <h3>The Real Impact on Student Life 💫</h3>
+
+                    <p>Here's the truth nobody tells you: <strong>your mental wellness affects literally everything</strong>. Your concentration in class, your ability to remember what you studied, your relationships with friends and family, even your physical health. When you're constantly stressed, your brain physically can't work properly.</p>
+
+                    <p>Research shows that students who practice mindfulness have <strong>better grades, improved memory, lower anxiety, and better sleep</strong>. But beyond statistics, it's about feeling like yourself again—laughing without guilt, enjoying your chai, sleeping peacefully, actually living your college years instead of just surviving them.</p>
+
+                    <h3>Why Yoga & Mindfulness Matter 🧘‍♀️</h3>
+
+                    <p>You don't need expensive gyms or hours of time. <strong>10 minutes of stretching</strong> can ease that terrible neck pain from hunching over books. <strong>5 deep breaths</strong> before an exam can transform your performance. <strong>A 15-minute walk</strong> can clear your mind better than scrolling for an hour.</p>
+
+                    <p>These aren't just "wellness trends"—they're proven tools that actually work. Yoga reduces cortisol (the stress hormone), meditation literally rewires your brain for calm, and simple self-care practices boost your mood and energy.</p>
+
+                    <h3>My Promise to You 💜</h3>
+
+                    <p>I'm not a therapist or a guru. I'm just a student who believes we all deserve to feel good, to be kind to ourselves, and to know that <strong>it's okay to not be okay sometimes</strong>. This website is my way of sharing what saved me, hoping it might help save you too.</p>
+
+                    <p>You're not alone in this journey. Let's take care of ourselves together, one mindful breath at a time. You deserve peace, joy, and all the beautiful things life has to offer. 🌸</p>
+
+                    <p style="text-align: right; font-style: italic; color: var(--purple); margin-top: 50px; font-size: 1.3rem;">With infinite love and light,<br><span style="font-size: 1.7rem; font-family: 'Pacifico', cursive;">Riya 💜✨</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Topics Section -->
+        <section class="topics-section">
+            <h2 class="section-title reveal">Explore Wellness Topics 🌈</h2>
+            <div class="topics-grid">
+                <div class="topic-card reveal" data-topic="mental-health">
+                    <div class="topic-content">
+                        <div class="topic-icon">🧠</div>
+                        <h3>Mental Health Matters</h3>
+                        <p>Understanding your mind, healing your heart, and finding support when you need it most.</p>
+                    </div>
+                </div>
+                <div class="topic-card reveal" data-topic="stress">
+                    <div class="topic-content">
+                        <div class="topic-icon">😌</div>
+                        <h3>Stress Management</h3>
+                        <p>Real tools for handling exam pressure, deadlines, and the everyday chaos of student life.</p>
+                    </div>
+                </div>
+                <div class="topic-card reveal" data-topic="yoga">
+                    <div class="topic-content">
+                        <div class="topic-icon">🧘‍♀️</div>
+                        <h3>Yoga & Stretching</h3>
+                        <p>Simple poses perfect for busy students—no mat, no experience, no problem!</p>
+                    </div>
+                </div>
+                <div class="topic-card reveal" data-topic="meditation">
+                    <div class="topic-content">
+                        <div class="topic-icon">🌸</div>
+                        <h3>Meditation & Mindfulness</h3>
+                        <p>Quick practices to calm your mind and find your center in just 5 minutes.</p>
+                    </div>
+                </div>
+                <div class="topic-card reveal" data-topic="habits">
+                    <div class="topic-content">
+                        <div class="topic-icon">💪</div>
+                        <h3>Healthy Habits</h3>
+                        <p>Sleep better, eat well, build routines that stick—all on a student budget!</p>
+                    </div>
+                </div>
+                <div class="topic-card reveal" data-topic="self-care">
+                    <div class="topic-content">
+                        <div class="topic-icon">✨</div>
+                        <h3>Self-Care Rituals</h3>
+                        <p>Weekly practices, journaling prompts, and little joys that make life beautiful.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why It Matters -->
+        <section class="why-section reveal">
+            <h2 class="section-title">Why Wellness Matters for Students 🎓</h2>
+            <div class="title-divider"></div>
+            <div class="why-grid">
+                <div class="why-item">
+                    <div class="why-icon">📚</div>
+                    <h4>Better Academic Performance</h4>
+                    <p>A calm, healthy mind absorbs information better, focuses longer, and remembers more.</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">💤</div>
+                    <h4>Improved Sleep Quality</h4>
+                    <p>Less stress means better sleep, which means better everything else in your life!</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">❤️</div>
+                    <h4>Stronger Relationships</h4>
+                    <p>When you feel good, you show up better for friends, family, and yourself.</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">🌟</div>
+                    <h4>Increased Confidence</h4>
+                    <p>Self-care builds self-esteem and gives you strength to tackle any challenge.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources -->
+        <section class="resources-section">
+            <h2 class="section-title reveal">Helpful Resources 📱</h2>
+            <div class="resources-grid">
+                <div class="resource-card reveal">
+                    <h4>Mental Health Helplines</h4>
+                    <ul>
+                        <li>📞 Vandrevala Foundation: 1860-2662-345</li>
+                        <li>📞 iCall: 9152987821</li>
+                        <li>📞 NIMHANS: 080-46110007</li>
+                        <li>📞 Mann Talks: +91-8686139139</li>
+                    </ul>
+                </div>
+                <div class="resource-card reveal">
+                    <h4>Meditation Apps</h4>
+                    <ul>
+                        <li>🎧 Headspace</li>
+                        <li>🎧 Calm</li>
+                        <li>🎧 Insight Timer</li>
+                        <li>🎧 Smiling Mind</li>
+                    </ul>
+                </div>
+                <div class="resource-card reveal">
+                    <h4>Wellness Websites</h4>
+                    <ul>
+                        <li>🌐 Mind.org.uk</li>
+                        <li>🌐 HelpGuide.org</li>
+                        <li>🌐 YourDOST</li>
+                        <li>🌐 Active Minds</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p class="footer-text">Made with <span class="footer-heart">💜</span> by Riya</p>
+        <div class="social-links">
+            <a href="#" title="Instagram">📷</a>
+            <a href="#" title="Email">✉️</a>
+            <a href="#" title="LinkedIn">💼</a>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-title"></h2>
+            <div id="modal-body" class="content-body"></div>
+        </div>
+    </div>
+
+    <script>
+        // Topic content (same as before)
+        const topicContent = {
+            'mental-health': {
+                title: 'Mental Health Matters 🧠',
+                content: `
+                    <h4>Understanding Your Mental Health</h4>
+                    <p>Mental health is just as important as physical health. It affects how we think, feel, and act in our daily lives. For students, mental health challenges can manifest as:</p>
+                    <ul>
+                        <li>Constant worry about grades and future</li>
+                        <li>Feeling overwhelmed by assignments</li>
+                        <li>Difficulty concentrating or making decisions</li>
+                        <li>Changes in sleep or appetite</li>
+                        <li>Losing interest in activities you once enjoyed</li>
+                        <li>Feeling isolated or disconnected from others</li>
+                    </ul>
+                    
+                    <h4>When to Seek Help</h4>
+                    <p>It's brave and important to ask for help when you need it. Consider reaching out if:</p>
+                    <ul>
+                        <li>Your feelings interfere with daily activities</li>
+                        <li>You feel hopeless or have thoughts of self-harm</li>
+                        <li>You're using substances to cope</li>
+                        <li>Physical symptoms appear without medical cause</li>
+                        <li>Friends or family express concern</li>
+                    </ul>
+                    
+                    <h4>Where to Get Support</h4>
+                    <ul>
+                        <li>Campus counseling services (usually free!)</li>
+                        <li>Trusted professors or mentors</li>
+                        <li>Mental health helplines (see Resources section)</li>
+                        <li>Online therapy platforms like BetterHelp or Talkspace</li>
+                        <li>Support groups for students</li>
+                    </ul>
+                    
+                    <p><strong>Remember:</strong> Seeking help is a sign of strength, not weakness. Your mental health deserves the same care as your physical health. 💜</p>
+                `
+            },
+            'stress': {
+                title: 'Stress Management 😌',
+                content: `
+                    <h4>Quick Stress-Relief Techniques</h4>
+                    <p>When stress hits hard, try these immediate relief methods:</p>
+                    <ul>
+                        <li><strong>4-7-8 Breathing:</strong> Breathe in for 4 counts, hold for 7, exhale for 8. Repeat 4 times.</li>
+                        <li><strong>5-4-3-2-1 Grounding:</strong> Name 5 things you see, 4 you feel, 3 you hear, 2 you smell, 1 you taste</li>
+                        <li><strong>Progressive Muscle Relaxation:</strong> Tense and release each muscle group from toes to head</li>
+                        <li><strong>Take a Walk:</strong> Even 10 minutes outside can reset your nervous system</li>
+                        <li><strong>Cold Water:</strong> Splash your face or hold ice cubes to activate your calming response</li>
+                    </ul>
+                    
+                    <h4>Long-Term Stress Management</h4>
+                    <ul>
+                        <li>Break large tasks into smaller, manageable steps</li>
+                        <li>Use time-blocking to create study schedules</li>
+                        <li>Learn to say "no" to commitments that drain you</li>
+                        <li>Create a "worry time"—15 minutes daily to acknowledge concerns, then let them go</li>
+                        <li>Build a support system of friends who understand</li>
+                        <li>Limit caffeine and get regular exercise</li>
+                    </ul>
+                    
+                    <h4>Before Exams</h4>
+                    <ul>
+                        <li>Start studying weeks in advance, not days</li>
+                        <li>Create study groups for accountability</li>
+                        <li>Practice past papers in timed conditions</li>
+                        <li>Get 7-9 hours of sleep, especially before the exam</li>
+                        <li>Avoid all-nighters—they hurt more than help</li>
+                        <li>Have a calming pre-exam routine (music, breathing, affirmations)</li>
+                    </ul>
+                `
+            },
+            'yoga': {
+                title: 'Yoga & Stretching 🧘‍♀️',
+                content: `
+                    <h4>Simple Desk Stretches (5 minutes)</h4>
+                    <p>Perfect for between classes or study sessions:</p>
+                    <ul>
+                        <li><strong>Neck Rolls:</strong> Slowly roll your head in circles, 5 times each direction</li>
+                        <li><strong>Shoulder Shrugs:</strong> Lift shoulders to ears, hold 5 seconds, release. Repeat 10 times</li>
+                        <li><strong>Seated Twist:</strong> Sit tall, twist right, hold 30 seconds, repeat left</li>
+                        <li><strong>Wrist Circles:</strong> Make circles with your wrists, 10 each direction</li>
+                        <li><strong>Ankle Rotations:</strong> Lift foot, rotate ankle clockwise then counter-clockwise</li>
+                    </ul>
+                    
+                    <h4>Beginner Yoga Poses</h4>
+                    <ul>
+                        <li><strong>Child's Pose:</strong> Kneel, sit on heels, reach arms forward. Perfect for calming anxiety</li>
+                        <li><strong>Cat-Cow:</strong> On hands and knees, arch and round your back. Great for spine flexibility</li>
+                        <li><strong>Downward Dog:</strong> Inverted V-shape. Energizes and stretches whole body</li>
+                        <li><strong>Legs Up the Wall:</strong> Lie down, legs straight up against wall. Amazing for tired legs and stress</li>
+                        <li><strong>Corpse Pose:</strong> Lie flat, arms at sides, breathe deeply. Perfect for meditation</li>
+                    </ul>
+                    
+                    <h4>Morning Routine (10 minutes)</h4>
+                    <ol>
+                        <li>Sun Salutations (5 rounds) - 5 minutes</li>
+                        <li>Warrior Poses I & II - 2 minutes</li>
+                        <li>Tree Pose (balance) - 1 minute</li>
+                        <li>Final relaxation - 2 minutes</li>
+                    </ol>
+                    
+                    <p><strong>Pro Tip:</strong> YouTube channels like Yoga with Adriene offer free beginner-friendly videos! Start with 10 minutes and work your way up. 🌿</p>
+                `
+            },
+            'meditation': {
+                title: 'Meditation & Mindfulness 🌸',
+                content: `
+                    <h4>5-Minute Breathing Meditation</h4>
+                    <p>Perfect for beginners:</p>
+                    <ol>
+                        <li>Sit comfortably with your back straight</li>
+                        <li>Close your eyes or soften your gaze</li>
+                        <li>Breathe naturally and notice each breath</li>
+                        <li>When your mind wanders (it will!), gently return focus to breathing</li>
+                        <li>Continue for 5 minutes, using a timer</li>
+                    </ol>
+                    
+                    <h4>Mindfulness Throughout the Day</h4>
+                    <ul>
+                        <li><strong>Mindful Eating:</strong> Eat one meal without phone/TV, savor each bite</li>
+                        <li><strong>Walking Meditation:</strong> Focus on each footstep, the feeling of ground beneath you</li>
+                        <li><strong>Body Scan:</strong> Lie down, mentally scan from toes to head, releasing tension</li>
+                        <li><strong>Mindful Listening:</strong> In conversations, truly listen without planning your response</li>
+                        <li><strong>Gratitude Pause:</strong> Before bed, think of 3 things you're grateful for</li>
+                    </ul>
+                    
+                    <h4>Guided Meditation Resources</h4>
+                    <ul>
+                        <li>Headspace app - great for beginners</li>
+                        <li>Insight Timer - largest free library</li>
+                        <li>Calm app - beautiful sleep stories</li>
+                        <li>YouTube: "The Honest Guys" for free guided meditations</li>
+                        <li>Spotify has many meditation playlists</li>
+                    </ul>
+                    
+                    <h4>Tips for Success</h4>
+                    <ul>
+                        <li>Start with just 2-5 minutes daily</li>
+                        <li>Same time each day builds habit</li>
+                        <li>It's normal for mind to wander—that's not failure!</li>
+                        <li>Find a quiet, comfortable spot</li>
+                        <li>Be patient with yourself</li>
+                    </ul>
+                `
+            },
+            'habits': {
+                title: 'Healthy Habits 💪',
+                content: `
+                    <h4>Sleep Hygiene</h4>
+                    <ul>
+                        <li><strong>Consistent Schedule:</strong> Sleep and wake at same time, even weekends</li>
+                        <li><strong>Wind-Down Routine:</strong> No screens 1 hour before bed, dim lights, read or stretch</li>
+                        <li><strong>Cool Room:</strong> Keep bedroom around 65-68°F (18-20°C)</li>
+                        <li><strong>No Caffeine After 2 PM:</strong> It stays in your system for 6-8 hours</li>
+                        <li><strong>Limit Naps:</strong> If you nap, keep it under 30 minutes before 3 PM</li>
+                    </ul>
+                    
+                    <h4>Nutrition on a Budget</h4>
+                    <ul>
+                        <li>Buy seasonal fruits and vegetables</li>
+                        <li>Cook rice, lentils (dal) in bulk—cheap and nutritious</li>
+                        <li>Eggs are affordable protein</li>
+                        <li>Drink water, not expensive juices or sodas</li>
+                        <li>Prep meals on Sunday for the week</li>
+                        <li>Keep healthy snacks (nuts, fruits) in your bag</li>
+                    </ul>
+                    
+                    <h4>Daily Movement</h4>
+                    <ul>
+                        <li>Take stairs instead of elevator</li>
+                        <li>Walk or bike to class when possible</li>
+                        <li>Do 10 squats during commercial breaks</li>
+                        <li>Join free campus sports or dance clubs</li>
+                        <li>YouTube workout videos (no gym needed!)</li>
+                        <li>Aim for 30 minutes of movement daily</li>
+                    </ul>
+                    
+                    <h4>Hydration</h4>
+                    <ul>
+                        <li>Carry a water bottle everywhere</li>
+                        <li>Drink a glass when you wake up</li>
+                        <li>Have water before each meal</li>
+                        <li>Set phone reminders to drink water</li>
+                        <li>Aim for 8-10 glasses daily</li>
+                    </ul>
+                    
+                    <h4>Building Habits That Stick</h4>
+                    <ol>
+                        <li>Start ridiculously small (2 minutes of meditation, not 30)</li>
+                        <li>Stack new habits on existing ones</li>
+                        <li>Track your progress (calendar, app)</li>
+                        <li>Celebrate small wins</li>
+                        <li>Be kind when you miss a day—just restart tomorrow</li>
+                    </ol>
+                `
+            },
+            'self-care': {
+                title: 'Self-Care Rituals ✨',
+                content: `
+                    <h4>Daily Self-Care (5-10 minutes)</h4>
+                    <ul>
+                        <li>Morning: Stretch in bed before getting up</li>
+                        <li>Write 3 things you're grateful for</li>
+                        <li>Evening skincare routine with intention</li>
+                        <li>Brew your favorite tea mindfully</li>
+                        <li>5-minute meditation or breathing</li>
+                        <li>Listen to one favorite song fully present</li>
+                    </ul>
+                    
+                    <h4>Weekly Self-Care Sundays</h4>
+                    <ul>
+                        <li><strong>Digital Detox:</strong> No social media for a few hours</li>
+                        <li><strong>Pamper Session:</strong> Face mask, hair treatment, long bath</li>
+                        <li><strong>Creative Time:</strong> Paint, write, dance—no judgment, just joy</li>
+                        <li><strong>Nature Walk:</strong> Visit a park, breathe fresh air</li>
+                        <li><strong>Call Loved Ones:</strong> Connect with family or old friends</li>
+                        <li><strong>Meal Prep:</strong> Cook something nourishing for the week</li>
+                    </ul>
+                    
+                    <h4>Journaling Prompts</h4>
+                    <ul>
+                        <li>What made me smile today?</li>
+                        <li>What am I proud of this week?</li>
+                        <li>What do I need to let go of?</li>
+                        <li>How do I want to feel tomorrow?</li>
+                        <li>What would I tell my younger self?</li>
+                        <li>What boundaries do I need to set?</li>
+                    </ul>
+                    
+                    <h4>Budget-Friendly Self-Care</h4>
+                    <ul>
+                        <li>Free yoga videos on YouTube</li>
+                        <li>Library books instead of buying</li>
+                        <li>Home spa with DIY face masks (honey, turmeric, yogurt)</li>
+                        <li>Podcast walks instead of expensive therapy</li>
+                        <li>Picnics in the park with friends</li>
+                        <li>Dance parties in your room</li>
+                    </ul>
+                    
+                    <h4>Emergency Self-Care Kit</h4>
+                    <p>Keep these ready for bad days:</p>
+                    <ul>
+                        <li>Favorite tea or hot chocolate</li>
+                        <li>Soft blanket or hoodie</li>
+                        <li>Comfort playlist</li>
+                        <li>Journal and pen</li>
+                        <li>Photos of happy memories</li>
+                        <li>List of reasons you're awesome</li>
+                        <li>Friend to call who always lifts you up</li>
+                    </ul>
+                `
+            }
+        };
+
+        // Affirmations
+        const affirmations = [
+            "You are worthy of peace, rest, and all the good things coming your way",
+            "Your mental health matters more than any deadline",
+            "It's okay to take breaks. You're doing amazing!",
+            "Progress, not perfection. You're exactly where you need to be",
+            "Be gentle with yourself. You're doing the best you can",
+            "Your worth isn't measured by your productivity",
+            "Small steps forward are still steps forward",
+            "You deserve to feel good in your own mind and body",
+            "Taking care of yourself isn't selfish—it's necessary",
+            "Your feelings are valid, and you are not alone"
+        ];
+
+        document.getElementById('affirmation').textContent = `"${affirmations[Math.floor(Math.random() * affirmations.length)]}"`;
+
+        // Modal functionality
+        const modal = document.getElementById('modal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalBody = document.getElementById('modal-body');
+        const closeModal = document.querySelector('.close-modal');
+        const topicCards = document.querySelectorAll('.topic-card');
+
+        topicCards.forEach(card => {
+            card.addEventListener('click', function() {
+                const topic = this.getAttribute('data-topic');
+                const content = topicContent[topic];
+                
+                modalTitle.textContent = content.title;
+                modalBody.innerHTML = content.content;
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        closeModal.addEventListener('click', () => {
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Scroll reveal
+        function reveal() {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(element => {
+                const windowHeight = window.innerHeight;
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 100;
+                
+                if (elementTop < windowHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', reveal);
+        reveal();
+
+        // Create falling petals
+        function createPetal() {
+            const petal = document.createElement('div');
+            petal.className = 'petal';
+            petal.style.left = Math.random() * 100 + '%';
+            petal.style.animationDuration = (Math.random() * 3 + 5) + 's';
+            petal.style.animationDelay = Math.random() * 5 + 's';
+            document.getElementById('petals-container').appendChild(petal);
+            
+            setTimeout(() => petal.remove(), 10000);
+        }
+
+        for (let i = 0; i < 15; i++) {
+            setTimeout(createPetal, i * 500);
+        }
+
+        setInterval(createPetal, 1000);
+
+        // Create sparkles
+        function createSparkle() {
+            const sparkle = document.createElement('div');
+            sparkle.className = 'sparkle';
+            sparkle.style.left = Math.random() * 100 + '%';
+            sparkle.style.top = Math.random() * 100 + '%';
+            sparkle.style.animationDelay = Math.random() * 2 + 's';
+            document.getElementById('sparkles-container').appendChild(sparkle);
+            
+            setTimeout(() => sparkle.remove(), 2000);
+        }
+
+        setInterval(createSparkle, 250);
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
